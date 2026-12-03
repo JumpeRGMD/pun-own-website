@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department of Humor & Wordplay Compliance</title>
+  <style>
+    body {
+      background-color: #0b0c10;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      padding: 20px;
+    }
+    .card {
+      background: #1f2833;
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 420px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    }
+    button {
+      background-color: #45a29e;
+      color: #0b0c10;
+      border: none;
+      padding: 14px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    #prank { display: none; }
+    img { max-width: 240px; margin: 20px auto; display: block; }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="gate">
+    <h2>Permit #PUN-2026-884</h2>
+    <p>Status: <strong>EXPIRING SOON</strong></p>
+    <p>Click below to complete mandatory license verification.</p>
+    <button onclick="triggerPrank()">Verify & Renew License</button>
+  </div>
+
+  <div class="card" id="prank">
+    <h1>HAHA IT WAS A JOKE</h1>
+    <img src="sans.png" alt="Sans">
+    <p>Your Dad Joke License is valid forever.</p>
+    <audio id="song" src="dogsong.mp3" loop></audio>
+  </div>
+
+  <script>
+    function triggerPrank() {
+      document.getElementById('gate').style.display = 'none';
+      document.getElementById('prank').style.display = 'block';
+      document.getElementById('song').play();
+    }
+  </script>
+
+</body>
+</html>
